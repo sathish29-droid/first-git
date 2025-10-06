@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DARK ORGINS - The Deepest Roast</title>
+    <!-- Load Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Font Inter and Oswald for a modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Oswald:wght@700&display=swap" rel="stylesheet">
+    <!-- Load Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- External Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="text-stone-200">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-stone-900 shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center py-4">
+            <!-- Logo -->
+            <a href="#hero" class="text-3xl font-extrabold tracking-widest text-amber-500">
+                DARK ORGINS
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#hero" class="text-stone-300 hover:text-amber-500 transition duration-300 font-semibold">Home</a>
+                <a href="#details" class="text-stone-300 hover:text-amber-500 transition duration-300 font-semibold">The Roast</a>
+                <a href="#features" class="text-stone-300 hover:text-amber-500 transition duration-300 font-semibold">Why Us</a>
+                <a href="#pricing" class="bg-amber-700 text-white px-4 py-1 rounded-full hover:bg-amber-600 transition duration-300">Buy Now</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-button" class="md:hidden p-2 text-amber-500 hover:text-amber-400 rounded-lg transition duration-300" aria-label="Toggle navigation">
+                <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-stone-800 absolute w-full transition-all duration-300">
+            <nav class="flex flex-col space-y-2 p-4">
+                <a href="#hero" class="block py-2 text-stone-300 hover:text-amber-500 transition duration-300 border-b border-stone-700">Home</a>
+                <a href="#details" class="block py-2 text-stone-300 hover:text-amber-500 transition duration-300 border-b border-stone-700">The Roast</a>
+                <a href="#features" class="block py-2 text-stone-300 hover:text-amber-500 transition duration-300 border-b border-stone-700">Why Us</a>
+                <a href="#pricing" class="block py-2 text-amber-500 font-bold hover:text-amber-400">Buy Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="hero" class="relative pt-16 md:pt-24 pb-16 bg-stone-900 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="md:grid md:grid-cols-2 md:gap-12 items-center">
+                    <!-- Hero Content -->
+                    <div class="text-center md:text-left mb-12 md:mb-0">
+                        <span class="text-amber-500 text-xl font-semibold tracking-wide block mb-3">Single Origin. Deeply Roasted.</span>
+                        <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight text-white mb-6">
+                            DARK ORGINS
+                        </h1>
+                        <p class="text-stone-300 text-lg mb-8 max-w-xl mx-auto md:mx-0">
+                            A bold, uncompromising dark roast for those who demand intensity. Experience the rich, smoky depth that defines truly premium coffee.
+                        </p>
+                        <a href="#pricing" class="inline-block bg-amber-700 text-white text-xl font-bold py-4 px-10 rounded-lg shadow-xl hover:bg-amber-600 transition duration-300 transform hover:scale-105">
+                            Taste the Intensity
+                        </a>
+                    </div>
+                    
+                    <!-- Hero Image Placeholder (Now: Stylized Coffee Bag) -->
+                    <div class="rounded-xl shadow-2xl relative flex items-center justify-center min-h-[400px] bg-[#2c2c2c] overflow-hidden p-8" style="perspective: 1000px;">
+                        <!-- The Coffee Bag Element -->
+                        <div class="w-64 h-96 bg-[#0d0d0d] rounded-xl rounded-t-3xl shadow-2xl relative p-6 flex flex-col items-center justify-center transition-transform duration-500 hover:scale-105"
+                            style="transform: rotateY(-15deg) rotateX(5deg) scale(1.05); transform-style: preserve-3d; border: 1px solid #4a4a4a;">
+                            
+                            <!-- Top Seal / Zipper -->
+                            <div class="absolute -top-3 w-11/12 h-4 bg-amber-700/80 rounded shadow-md"></div>
+
+                            <!-- Main Logo/Text on Bag -->
+                            <div class="text-center mt-4">
+                                <p class="text-amber-500 font-bold text-lg tracking-widest mb-1 opacity-80">PREMIUM ROAST</p>
+                                <h2 class="text-white text-5xl font-extrabold tracking-widest leading-none font-oswald" style="font-family: 'Oswald', sans-serif;">
+                                    DARK<br>ORGINS
+                                </h2>
+                                <p class="text-stone-400 text-sm mt-3 border-t border-stone-700 pt-2">INTENSITY LEVEL: 5/5</p>
+                            </div>
+
+                            <!-- Bottom Detail (Coffee Beans icon) -->
+                            <div class="absolute bottom-0 w-full h-1/4 bg-amber-900/10 rounded-b-xl border-t border-amber-700/50 flex items-center justify-center">
+                                <i data-lucide="coffee" class="w-10 h-10 text-amber-500/70"></i>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Product Details / Roast Profile -->
+        <section id="details" class="py-20 bg-stone-800">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-amber-500 mb-4">The Deepest Roast Profile</h2>
+                <p class="text-stone-300 text-xl mb-12 max-w-3xl mx-auto">
+                    A culmination of art and science, our European-style roast draws out maximum richness without bitterness.
+                </p>
+
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <!-- Detail Card 1: Roast Level -->
+                    <div class="p-6 bg-stone-900 rounded-xl shadow-lg border border-amber-700/30">
+                        <i data-lucide="flame" class="w-10 h-10 mx-auto text-amber-500 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-white mb-2">Roast Level</h3>
+                        <p class="text-amber-500 text-3xl font-extrabold">DARK</p>
+                        <p class="text-stone-400 mt-2">Perfectly scorched to a deep mahogany, ensuring a smooth, powerful finish.</p>
+                    </div>
+
+                    <!-- Detail Card 2: Tasting Notes -->
+                    <div class="p-6 bg-stone-900 rounded-xl shadow-lg border border-amber-700/30">
+                        <i data-lucide="droplets" class="w-10 h-10 mx-auto text-amber-500 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-white mb-2">Tasting Notes</h3>
+                        <ul class="text-stone-300 list-disc list-inside space-y-1 mt-4">
+                            <li>Smoked Cocoa</li>
+                            <li>Molasses</li>
+                            <li>Charcoal Finish</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Detail Card 3: Origin -->
+                    <div class="p-6 bg-stone-900 rounded-xl shadow-lg border border-amber-700/30">
+                        <i data-lucide="map-pin" class="w-10 h-10 mx-auto text-amber-500 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-white mb-2">Origin</h3>
+                        <p class="text-stone-300 text-xl font-extrabold">South America</p>
+                        <p class="text-stone-400 mt-2">Select high-altitude Arabica beans for unmatched density and complexity.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Unique Selling Points (Features) -->
+        <section id="features" class="py-20 bg-stone-900">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-white mb-10">Why Choose DARK ORGINS?</h2>
+                
+                <div class="space-y-12">
+                    <!-- Feature 1 -->
+                    <div class="flex flex-col md:flex-row items-center md:space-x-12">
+                        <div class="w-16 h-16 flex items-center justify-center bg-amber-700 rounded-full flex-shrink-0 mb-4 md:mb-0">
+                            <i data-lucide="star" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <div class="md:text-left text-center">
+                            <h3 class="text-2xl font-bold text-amber-500 mb-2">Uncompromising Quality</h3>
+                            <p class="text-stone-300 text-lg">
+                                We hand-select only the top 1% of beans, ensuring a flawless cup every single time. No broken or defective beans are ever used.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="flex flex-col md:flex-row items-center md:space-x-12">
+                        <div class="w-16 h-16 flex items-center justify-center bg-amber-700 rounded-full flex-shrink-0 mb-4 md:mb-0">
+                            <i data-lucide="leaf" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <div class="md:text-left text-center">
+                            <h3 class="text-2xl font-bold text-amber-500 mb-2">Ethical & Sustainable</h3>
+                            <p class="text-stone-300 text-lg">
+                                Certified fair trade practices and sustainable farming are at our core. Good coffee should also do good in the world.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="flex flex-col md:flex-row items-center md:space-x-12">
+                        <div class="w-16 h-16 flex items-center justify-center bg-amber-700 rounded-full flex-shrink-0 mb-4 md:mb-0">
+                            <i data-lucide="clock" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <div class="md:text-left text-center">
+                            <h3 class="text-2xl font-bold text-amber-500 mb-2">Freshness Guaranteed</h3>
+                            <p class="text-stone-300 text-lg">
+                                Roasted, packaged, and shipped on the same day. Our freshness seal locks in the maximum flavor and aroma.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Pricing and CTA -->
+        <section id="pricing" class="py-20 bg-stone-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-5xl font-extrabold text-white mb-4">Choose Your ORGIN</h2>
+                <p class="text-stone-300 text-xl mb-12">Select the path to your perfect morning.</p>
+
+                <div class="grid md:grid-cols-3 gap-10">
+                    <!-- Option 1: Single Bag -->
+                    <div class="bg-stone-900 p-8 rounded-xl shadow-2xl border-2 border-transparent hover:border-amber-700 transition duration-300">
+                        <h3 class="text-3xl font-bold text-amber-500 mb-4">Single Bag</h3>
+                        <p class="text-stone-400 text-lg mb-6">A one-time taste of the deep roast.</p>
+                        <div class="text-5xl font-extrabold text-white mb-6">$19.99</div>
+                        <a href="#" class="block bg-amber-700 text-white font-bold py-3 rounded-lg hover:bg-amber-600 transition duration-300">Add to Cart</a>
+                    </div>
+
+                    <!-- Option 2: Monthly Subscription (Recommended) -->
+                    <div class="bg-amber-700 p-8 rounded-xl shadow-2xl transform scale-105 border-4 border-amber-500 transition duration-500">
+                        <div class="absolute top-0 right-0 bg-stone-900 text-amber-500 text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">BEST VALUE</div>
+                        <h3 class="text-3xl font-bold text-stone-900 mb-4">Monthly Ritual</h3>
+                        <p class="text-stone-900 text-lg mb-6 font-semibold">Never run out. Save 15% automatically.</p>
+                        <div class="text-5xl font-extrabold text-white mb-6">$16.99/mo</div>
+                        <a href="#" class="block bg-stone-900 text-amber-500 font-bold py-3 rounded-lg hover:bg-stone-800 transition duration-300">Subscribe & Save</a>
+                    </div>
+
+                    <!-- Option 3: Double Pack -->
+                    <div class="bg-stone-900 p-8 rounded-xl shadow-2xl border-2 border-transparent hover:border-amber-700 transition duration-300">
+                        <h3 class="text-3xl font-bold text-amber-500 mb-4">Double Pack</h3>
+                        <p class="text-stone-400 text-lg mb-6">Stock up and share the dark delight.</p>
+                        <div class="text-5xl font-extrabold text-white mb-6">$37.99</div>
+                        <a href="#" class="block bg-amber-700 text-white font-bold py-3 rounded-lg hover:bg-amber-600 transition duration-300">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center text-center sm:text-left">
+            
+            <p class="text-sm text-stone-500 mb-4 sm:mb-0">&copy; 2024 DARK ORGINS Coffee. All rights reserved.</p>
+
+            <div class="flex space-x-6">
+                <a href="#" class="text-stone-400 hover:text-amber-500 transition duration-300" aria-label="Instagram">
+                    <i data-lucide="instagram" class="w-6 h-6"></i>
+                </a>
+                <a href="#" class="text-stone-400 hover:text-amber-500 transition duration-300" aria-label="Facebook">
+                    <i data-lucide="facebook" class="w-6 h-6"></i>
+                </a>
+                <a href="#" class="text-stone-400 hover:text-amber-500 transition duration-300" aria-label="Twitter">
+                    <i data-lucide="twitter" class="w-6 h-6"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

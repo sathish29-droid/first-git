@@ -1,0 +1,13 @@
+/* Custom styles to integrate the fonts and dark background seamlessly */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #1a1a1a; /* Very dark background */
+}
+h1, h2, h3 {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+}
+/* Custom scroll behavior for smooth scrolling on link clicks */
+html {
+    scroll-behavior: smooth;
+}
